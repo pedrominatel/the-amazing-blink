@@ -535,8 +535,12 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_footprint_libs": [
+      "Library"
+    ],
+    "pinned_symbol_libs": [
+      "Library"
+    ]
   },
   "meta": {
     "filename": "led-esp32-s31-coreboard.kicad_pro",
@@ -712,7 +716,7 @@
         "uuid": "ce4230c2-ad17-42a1-b4d7-c6754da8025e"
       }
     ],
-    "used_designators": "#PWR1-46,C1-7,F1,H1-4,J1-6,L1,Q1-5,R1-23,U1-5",
+    "used_designators": "#PWR1-46,#PWR69-83,C1-7,C10-11,D1-2,F1,H1-4,J1-6,J10-14,L1,Q1-5,R1-23,R32-42,U1-5",
     "variants": []
   },
   "sheets": [
